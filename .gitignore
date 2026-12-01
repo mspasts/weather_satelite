@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.streamlit/
+.env
+.DS_Store
+Thumbs.db
